@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "nodelay7ar8",
+  "version": "${version}",
+  "name": "7ar8NoDelay",
+  "description": "Faster hit response and fewer client-side delays.",
+  "environment": "client",
+  "mixins": ["nodelay7ar8.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21" }
+}
